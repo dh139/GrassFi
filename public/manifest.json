@@ -1,0 +1,39 @@
+{
+  "name": "GrassFi — Touch Grass, Earn Yield",
+  "short_name": "GrassFi",
+  "description": "Stake crypto and prove physical presence daily to unlock DeFi yield multipliers.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#070f09",
+  "theme_color": "#3ddc6e",
+  "categories": ["finance", "lifestyle"],
+  "icons": [
+    {
+      "src": "/grass-icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/grass-icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Submit Proof",
+      "short_name": "Proof",
+      "description": "Submit your daily grass proof",
+      "url": "/proof"
+    },
+    {
+      "name": "Dashboard",
+      "short_name": "Dashboard",
+      "description": "View your streak and yield",
+      "url": "/dashboard"
+    }
+  ]
+}
